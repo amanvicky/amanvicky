@@ -1,64 +1,24 @@
 # Aman Elugam
 
-Software engineer in Hyderabad building open-source AI agents, computer-vision
-tools, and developer infrastructure. I maintain my public projects end to end:
-design, implementation, tests, releases, documentation, and issue triage.
+Software engineer in Hyderabad. I build open-source tools around AI agents, computer vision and developer security, and I spend a lot of time turning research papers into things people can actually run.
 
-## Featured maintained projects
+Lately that means reading a paper, rebuilding the idea clean-room, and shipping it as a working app with a live demo, tests and an honest benchmark against the naive baseline. Simplifications get stated plainly in each repo. No inflated numbers.
 
-### [SafeInstall](https://github.com/amanvicky/safeinstall)
+## Recent work
 
-Check a package before you install it. Paste an `npm install` / `pip install`
-command and get a live safety verdict: known vulnerabilities for that exact
-version, typosquat lookalikes, install scripts, staleness, maintainer count
-and licence, scored out of 100 with reasons. Free web app at
-https://amanvicky.github.io/safeinstall/ plus a zero-dependency Python CLI.
-No sign-up, no API keys.
+- [voiceops](https://github.com/amanvicky/voiceops) — talk while it works. Anchor answers instantly, producer runs tasks in the background, a commit policy stops it stating numbers before results land. From X-Live. [Live demo](https://amanvicky.github.io/voiceops/)
+- [dochop](https://github.com/amanvicky/dochop) — multi-hop answers from your documents with BM25, decision scoring and term-activation hops. No embeddings, no vector DB, no API keys. From SAG2. [Live demo](https://amanvicky.github.io/dochop/)
+- [contextpack](https://github.com/amanvicky/contextpack) — paste a repo and a task, get the densest context pack for your coding agent inside your token budget. From SaraCoder. [Live demo](https://amanvicky.github.io/contextpack/)
+- [safeinstall](https://github.com/amanvicky/safeinstall) — check an npm/PyPI package before you install it: known vulns, typosquats, install scripts, maintenance signals, one safety score. [Live demo](https://amanvicky.github.io/safeinstall/)
+- [Genesis-Business-Decoding-Engine](https://github.com/amanvicky/Genesis-Business-Decoding-Engine) — 18-agent venture-intelligence engine, Next.js + FastAPI, SEC filing history, adversarial red-team simulation, zero API keys.
 
-### [Genesis — Business Decoding Engine](https://github.com/amanvicky/Genesis-Business-Decoding-Engine)
+## Older projects I still maintain
 
-Free, open-source venture intelligence with no API keys required. Genesis
-turns a company name, URL, or rough idea into a sourced research brief using
-an 18-agent pipeline (Next.js + FastAPI), SEC EDGAR filing history, an
-adversarial red-team simulator, and a deterministic verdict protocol. Every
-claim links its source, and nothing leaves the user's machine.
+- [cleanroom](https://github.com/amanvicky/cleanroom) — paste a repo link, get a risk report, run it in a disposable sandbox with secrets scrubbed.
+- [Open-Broadcast](https://github.com/amanvicky/Open-Broadcast) — GPU-free eye-gaze correction for video calls, virtual camera, calibration wizard.
+- [honeypot-lite](https://github.com/amanvicky/honeypot-lite) — small defensive trap for scanners and brute-forcers.
+- [repo-reels](https://github.com/amanvicky/repo-reels) — turns trending repos into short faceless videos.
 
-### [cleanroom](https://github.com/amanvicky/cleanroom)
+Security reports: use GitHub private vulnerability reporting on the repo, it's enabled across my public projects.
 
-Paste a GitHub repository link and get a risk report, run it in a disposable
-sandbox with scrubbed secrets, and wipe it clean on exit. Static triage plus
-ephemeral sandboxing for safely evaluating untrusted code in the AI-agent era.
-
-### [OpenBroadcast](https://github.com/amanvicky/Open-Broadcast)
-
-GPU-free, real-time eye-gaze correction for video calls, with a virtual
-camera and calibration wizard. Part of a small gaze-tooling family that also
-includes a browser demo and an attention-measurement CLI.
-
-### [honeypot-lite](https://github.com/amanvicky/honeypot-lite)
-
-A real-time defensive trap for scanners and brute-forcers: fake SSH banner,
-telnet-style login and HTTP service, a live attack feed, and JSONL forensics.
-For use only on systems you own.
-
-### [repo-reels](https://github.com/amanvicky/repo-reels)
-
-An autonomous multi-agent studio that turns trending GitHub repositories into
-daily faceless short-form videos, with research, scripting, capture,
-rendering, and a machine quality gate.
-
-## What I work on
-
-- **AI agents** — multi-agent pipelines that end in decisions, not vibes
-- **Computer vision** — gaze correction and attention analytics that run locally
-- **Security tooling** — sandboxing, honeypots, and file-integrity monitoring
-- **DevOps** — AWS, Terraform, Kubernetes, and CI/CD automation
-
-## Maintainer notes
-
-- Projects are public and open source, with licenses, contribution guides,
-  and security reporting policies where applicable.
-- Bug reports and feature requests are welcome through each repository's
-  issue templates. Security issues should be reported privately, never as
-  public issues.
-- Portfolio: https://amanvicky.github.io
+Portfolio: https://amanvicky.github.io
