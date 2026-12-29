@@ -6,6 +6,15 @@ design, implementation, tests, releases, documentation, and issue triage.
 
 ## Featured maintained projects
 
+### [SafeInstall](https://github.com/amanvicky/safeinstall)
+
+Check a package before you install it. Paste an `npm install` / `pip install`
+command and get a live safety verdict: known vulnerabilities for that exact
+version, typosquat lookalikes, install scripts, staleness, maintainer count
+and licence, scored out of 100 with reasons. Free web app at
+https://amanvicky.github.io/safeinstall/ plus a zero-dependency Python CLI.
+No sign-up, no API keys.
+
 ### [Genesis — Business Decoding Engine](https://github.com/amanvicky/Genesis-Business-Decoding-Engine)
 
 Free, open-source venture intelligence with no API keys required. Genesis
