@@ -6,6 +6,8 @@ Lately that means reading a paper, rebuilding the idea clean-room, and shipping 
 
 ## Recent work
 
+- [mcp-guard](https://github.com/amanvicky/mcp-guard) — checks an agent's tool calls before they run: allow, ask a human, or block. Runs locally, nothing sent anywhere. Listed on mcpservers.org. [Live demo](https://amanvicky.github.io/mcp-guard/)
+- [answerledger](https://github.com/amanvicky/answerledger) — fill enterprise security questionnaires from answers you already approved, kept in a library you own. [Live demo](https://amanvicky.github.io/answerledger/)
 - [voiceops](https://github.com/amanvicky/voiceops) — talk while it works. Anchor answers instantly, producer runs tasks in the background, a commit policy stops it stating numbers before results land. From X-Live. [Live demo](https://amanvicky.github.io/voiceops/)
 - [dochop](https://github.com/amanvicky/dochop) — multi-hop answers from your documents with BM25, decision scoring and term-activation hops. No embeddings, no vector DB, no API keys. From SAG2. [Live demo](https://amanvicky.github.io/dochop/)
 - [contextpack](https://github.com/amanvicky/contextpack) — paste a repo and a task, get the densest context pack for your coding agent inside your token budget. From SaraCoder. [Live demo](https://amanvicky.github.io/contextpack/)
